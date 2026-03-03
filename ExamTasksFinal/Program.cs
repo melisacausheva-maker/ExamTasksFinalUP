@@ -9,12 +9,6 @@ if (adultTickets < 1 || adultTickets > 400)
     Console.WriteLine("Invalid number of tickets for adults.");
     return;
 }
-/*
-if (childrenTickets < 25 || childrenTickets > 120) 
-{
-    Console.WriteLine("Invalid number of tickets for children.");
-}
-*/
 
 if (netPricePerAdultTicket < 100.00 || netPricePerAdultTicket > 1600.00)
 {
