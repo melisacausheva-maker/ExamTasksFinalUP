@@ -18,16 +18,7 @@ while ((tournamentName = Console.ReadLine()) != "End of tournaments")
         int desisPoints = int.Parse(Console.ReadLine());
         int opponentPoints = int.Parse(Console.ReadLine());
 
-        if (desisPoints < 0 || desisPoints > 150)
-        {
-            Console.WriteLine("Invalid points.");
-            return;
-        }
-        if (opponentPoints < 0 || opponentPoints > 150)
-        {
-            Console.WriteLine("Invalid points.");
-            return;
-        }
+      
 
         int diff = desisPoints - opponentPoints;
         totalGames++;
